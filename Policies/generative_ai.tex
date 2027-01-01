@@ -1,81 +1,73 @@
 %!TEX program=lualatex
 %!TEX options=-synctex=1 -interaction=nonstopmode -halt-on-error "%DOC%.tex"
 \documentclass[11pt,pdfa,lastpage,minititle]{MishoNote}
-\title{Guidelines for Using Generative AI in Sho's Courses (July~2026)}
+\title{Guidelines for Using Generative AI in Sho's Courses (Feb.~2027)}
 \author{Sho Iwamoto}
 \hypersetup{
   pdflang={en-US},
   pdfauthortitle={Assistant Professor, National Sun Yat-sen University},
-  pdfsubject={Guidelines for Using Generative AI (July 2026 version) applied to Sho's lecture courses at National Sun Yat-sen University.},
+  pdfsubject={Guidelines for Using Generative AI (February 2027 version) applied to Sho's lecture courses at National Sun Yat-sen University.},
   pdfcontactemail={iwamoto@g-mail.nsysu.edu.tw},
   pdfcontacturl={https://www2.nsysu.edu.tw/iwamoto/},
   pdfcaptionwriter={Sho Iwamoto},
-  pdfcopyright={2024–2026 Sho Iwamoto},
+  pdfcopyright={2024–2027 Sho Iwamoto},
   pdflicenseurl={https://www2.nsysu.edu.tw/iwamoto/},
 }
+% LTeX: dictionary+=GAI dictionary+=GAIs
+
+\let\footnote\addnote
 \begin{document}
 \maketitle
-Generative AIs (GAIs) are powerful tools that assist us in many tasks%
-\addnote{Previous versions of this document are available on GitHub: \url{https://github.com/misho104/LectureCommon/commits/main/Notes/generative_ai.pdf}. You will notice how much the situation has changed due to the rapid improvement of GAIs. }%
-\addnote{This document was prepared with the assistance of GAIs. However, this kind of remark is no longer meaningful since we always use GAIs.}.
-Improving greatly in recent years, they were merely chatbots in 2024, but now agentic systems can autonomously plan, write, and debug software, or operate applications such as web browsers to accomplish complex tasks.
+Generative AIs (GAIs) were merely chatbots in 2024%
+\footnote{Previous versions of this document are available on GitHub: \url{https://github.com/misho104/LecturePublic/commits/main/Policies/generative_ai.pdf}. You will notice how much the situation has changed due to the rapid improvement of GAIs.}%
+\footnote{This document was prepared with the assistance of GAIs. However, this kind of remark is no longer meaningful since we always use GAIs.}.
+Now they write software, operate computers, and contribute to research in mathematics and physics.
+As of January 2027, the best GAIs outperform almost all humans, including many experts, at solving problems in these fields.
 
-As of 2026, free-to-use GAIs outperform most university students in physics and mathematics.
-Employers have little reason to hire someone who cannot use GAI effectively.
-The ability to work with GAI is now a baseline expectation for university graduates.
-
-At the same time, a solid foundation of your own is required to use GAIs appropriately.
-You need the basics in your head, ready to use without looking them up.
-Otherwise, you cannot judge whether a GAI answer is right or wrong.
-If you rely on GAI without understanding, you become a human-shaped interface that merely relays GAI output to others.
-Through your university education, you should \emph{learn how to use GAIs effectively} and \emph{build a solid foundation of knowledge and judgment for their responsible use}.
-
-\bigskip
-
-This guideline is provided to maximize your academic success and learning, and is based on Sho's opinions and personal understanding of modern GAIs.
-If you attend Sho's lecture courses, you should read this document together with \hrefFN{https://misho104.github.io/LecturePublic/submission_guideline.pdf}{Sho's Rules and Suggestions for Assignments}.
-Although it is impossible to detect GAI use with 100\% confidence, Sho reserves the right to give reduced or negative scores when violations are suspected.
+Everyone can use GAIs, so using them is no longer a special skill.
+What matters is to use them effectively and ethically, and this requires a solid foundation in your own head.
+Without it, you are just a human-shaped interface that relays GAI output to others, and people have little reason to work with you.
+So, through your university education, you should learn how to use GAIs effectively and ethically and build a solid foundation of knowledge and judgment.
 
 \OutputNote
 
-\subsection*{Regulations on Coding Assignments}
-For coding assignments, Sho \Emph{encourages} you to use GAIs, including agentic tools, and Sho evaluates your work assuming you have used them.
-Following the rules given in \href{https://misho104.github.io/LecturePublic/submission_guideline.pdf}{the guideline}, you must understand everything you write, including the codes.
-Sho may ask you to explain the overall structure of your code, why you chose a particular approach, and how any nontrivial component works.
+\subsection*{The Rule\normalfont\footnote{This rule is just for Sho's lecture courses.
+Read \href{https://misho104.github.io/LecturePublic/submission_guideline.pdf}{Sho's Rules and Suggestions for Assignments} (\url{https://misho104.github.io/LecturePublic/submission_guideline.pdf}) as well.}}
 
-\subsection*{Regulations on Other Assignments}
-For other assignments, Sho \Emph{does not forbid} your use of GAIs.
-As you need to follow \href{https://misho104.github.io/LecturePublic/submission_guideline.pdf}{the guideline},
+You may use GAIs for any purpose; no need to state that you used them.
+However, you are responsible for everything you submit.
+\Emph{You must be able to explain \emph{everything} in your submission}:
 \begin{miniitemize}
-  \item If you use GAI tools, you \Emph{must} state so clearly by, for example, writing ``\emph{I used ChatGPT to solve this problem}'', or put the mark {\color{pBlue}\fbox{\sffamily AI used}} on each relevant part of your submission.
-  \item You \Emph{must} be able to explain everything in your submission.
+  \item \Emph*{every sentence}: what it means, what each word means, and why you can claim it;
+  \item \Emph*{every equation}: what it means, what each symbol means, and why it is correct;
+  \item \Emph*{every figure and numerical result}: how you obtained it, and why it is reliable.
 \end{miniitemize}
-The key question is whether your submission demonstrates your own effort and understanding.
+``A GAI said so'' is not a reason.
+Sho may ask you to explain any part of your submission.
+If you cannot explain it, Sho may give you a reduced, zero, or negative score.
+
+\OutputNote
 
 \subsection*{Remarks on AI and Physics}
-As of July 2026, GAIs are highly reliable for coding and language-related tasks.
-In scientific and mathematical fields, the situation has also changed significantly.
-Recent \emph{reasoning models} can solve problems at the level of physics olympiads.
-They are no longer the ``often wrong in science'' tools of a few years ago.
+Using GAIs is now normal in physics, both in study and in research.
+You should assume that GAIs can solve almost all the problems in your textbooks.
 
 This has two implications for you.
-First, GAIs can be useful tutors and problem-solving assistants.
-However, they may make mistakes, especially on difficult or unfamiliar problems.
+First, GAIs can be excellent tutors.
+When you study by yourself, ask them to explain and to give hints, but do not ask them to think for you.
+GAIs still make mistakes, and it is extremely difficult to notice their mistakes.
 Read their explanations carefully, and if you have doubts or do not fully understand them, ask Sho or other professors.
 
-Second, and more importantly, if you can only solve the physics problems that GAIs can solve, you will have no advantage over GAIs.
+Second, and more importantly, you cannot compete with GAIs by solving well-defined problems.
 The goal of studying physics is not to compute answers, but to develop critical thinking: asking the right questions, recognizing mistakes in reasoning, and finding the best approach.
-These skills are also essential in the AI era, where you will be expected to use GAIs responsibly.
+These skills are essential in the AI era, where you will be expected to use GAIs responsibly.
+To train them, \Emph{solve problems and think by yourself first}.
+Sho does not encourage you to use GAIs here, because the purpose of the assignments is to build the knowledge in your own head.
+Remember that you cannot use GAIs in closed-book exams.
 
-
-\subsection*{Other guidelines}
-Guidelines on using GAIs are available online, such as
-\begin{miniitemize}
- \item \href{https://teaching.ucla.edu/resources/teaching-guides/using-generative-ai-reflectively-and-responsibly-in-teaching-and-learning/}{Using Generative AI Reflectively and Responsibly in Teaching and Learning} (UCLA)
- \item \href{https://about.open.ac.uk/policies-and-reports/policies-and-statements/gen-ai/generative-ai-students}{Generative AI for Students} (Open University)
- \item \href{https://info.atcoder.jp/entry/llm-rules-en}{AtCoder Rules against Generative AI}
-  \item \href{https://utelecon.adm.u-tokyo.ac.jp/docs/ai-tools-in-classes}{\JA{AIツールの授業における利用について}} (the University of Tokyo; in Japanese)
-\end{miniitemize}
-However, due to the rapid development of GAIs, documents written in 2022--2024 are now largely obsolete, and those written in 2025 must be read carefully.
-Check the last-update date.
+\subsection*{Outside Sho's Courses}
+This guideline covers only assignments in Sho's lecture courses.
+For everything else, such as other courses, theses, and journal papers, \Emph{check the latest rules every time}.
+GAIs are improving faster than society can agree on how to use them.
+The rules are therefore not stable, and they may change suddenly.
 \end{document}
